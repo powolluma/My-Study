@@ -1,0 +1,14 @@
+C:\Users\prog\Desktop\C#\3\Sender\bin\Debug\net10.0\Sender.exe
+C:\Users\prog\Desktop\C#\3\Sender\bin\Debug\net10.0\Sender.deps.json
+C:\Users\prog\Desktop\C#\3\Sender\bin\Debug\net10.0\Sender.runtimeconfig.json
+C:\Users\prog\Desktop\C#\3\Sender\bin\Debug\net10.0\Sender.dll
+C:\Users\prog\Desktop\C#\3\Sender\bin\Debug\net10.0\Sender.pdb
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\Sender.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\Sender.AssemblyInfoInputs.cache
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\Sender.AssemblyInfo.cs
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\Sender.csproj.CoreCompileInputs.cache
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\Sender.dll
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\refint\Sender.dll
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\Sender.pdb
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\Sender.genruntimeconfig.cache
+C:\Users\prog\Desktop\C#\3\Sender\obj\Debug\net10.0\ref\Sender.dll
