@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>560</width><height>460</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Найди пару</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayoutLeft">
+      <item>
+       <layout class="QHBoxLayout" name="horizontalLayoutInfo">
+        <item>
+         <widget class="QLabel" name="labelMoves">
+          <property name="text"><string>Ходов: 0</string></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelPairs">
+          <property name="text"><string>Пары: 0 из 8</string></property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QGridLayout" name="gridLayoutCards"/>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelStatus">
+        <property name="text"><string>Нажмите «Новая игра»</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="pushButtonNewGame">
+        <property name="text"><string>Новая игра</string></property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayoutRight">
+      <item>
+       <widget class="QLabel" name="labelHistory">
+        <property name="text"><string>История игр:</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QListWidget" name="listWidgetHistory"/>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
