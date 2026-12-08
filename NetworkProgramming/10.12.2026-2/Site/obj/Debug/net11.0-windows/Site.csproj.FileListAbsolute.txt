@@ -1,0 +1,16 @@
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\bin\Debug\net11.0-windows\Site.exe
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\bin\Debug\net11.0-windows\Site.deps.json
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\bin\Debug\net11.0-windows\Site.runtimeconfig.json
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\bin\Debug\net11.0-windows\Site.runtimeconfig.dev.json
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\bin\Debug\net11.0-windows\Site.dll
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\bin\Debug\net11.0-windows\Site.pdb
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.AssemblyInfoInputs.cache
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.AssemblyInfo.cs
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.csproj.CoreCompileInputs.cache
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.dll
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\refint\Site.dll
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.pdb
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.genruntimeconfig.cache
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\ref\Site.dll
+C:\Users\black\OneDrive\Desktop\10.12.2026-2\Site\obj\Debug\net11.0-windows\Site.csproj.Up2Date
